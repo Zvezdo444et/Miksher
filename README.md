@@ -1,6 +1,6 @@
 # Miksher
 
-**English** | [Русский](README_RU.md)
+**English** | [Русский](README.ru.md)
 
 ![Java](https://img.shields.io/badge/Java-23-orange?style=flat-square)
 ![Windows](https://img.shields.io/badge/Platform-Windows-blue?style=flat-square)
